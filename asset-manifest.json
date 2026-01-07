@@ -1,0 +1,22 @@
+{
+  "files": {
+    "main.css": "/Pizza-Menu-App/static/css/main.4f531f6e.css",
+    "main.js": "/Pizza-Menu-App/static/js/main.6ad62608.js",
+    "static/js/453.ab0ce8f5.chunk.js": "/Pizza-Menu-App/static/js/453.ab0ce8f5.chunk.js",
+    "static/media/funghi.jpg": "/Pizza-Menu-App/static/media/funghi.3bf98b594acb0c6c7910.jpg",
+    "static/media/margherita.jpg": "/Pizza-Menu-App/static/media/margherita.05c7f4dba268fc2ddab1.jpg",
+    "static/media/spinaci.jpg": "/Pizza-Menu-App/static/media/spinaci.9c5a8a68fb98b5b69bc8.jpg",
+    "static/media/prosciutto.jpg": "/Pizza-Menu-App/static/media/prosciutto.936205a0bf7285dc2294.jpg",
+    "static/media/salamino.jpg": "/Pizza-Menu-App/static/media/salamino.0189c48034992ea8ff6d.jpg",
+    "static/media/focaccia.jpg": "/Pizza-Menu-App/static/media/focaccia.94c1af05b10f3489f025.jpg",
+    "static/media/logo.svg": "/Pizza-Menu-App/static/media/logo.6ce24c58023cc2f8fd88fe9d219db6c6.svg",
+    "index.html": "/Pizza-Menu-App/index.html",
+    "main.4f531f6e.css.map": "/Pizza-Menu-App/static/css/main.4f531f6e.css.map",
+    "main.6ad62608.js.map": "/Pizza-Menu-App/static/js/main.6ad62608.js.map",
+    "453.ab0ce8f5.chunk.js.map": "/Pizza-Menu-App/static/js/453.ab0ce8f5.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.4f531f6e.css",
+    "static/js/main.6ad62608.js"
+  ]
+}
